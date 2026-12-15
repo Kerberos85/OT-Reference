@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LZPZDKACz0ni0vcyVgipaU8hKZEixxI3QDEiDSWHOgc=' 'sha256-wiwiIX0aHDXO4i9VAKmQwOy5BmmcEKq6Ns0Ibs3qqiY=' 'sha256-1pc4npfaXXoq31telZjqLUUJ+0sY5MdC3NDZ7EGALJI=' 'sha256-CYS9zaNcdkTycwevaRi7znmbzO/L8Lv6VR6ClwsK7mk=' 'sha256-MWqua0r2nBlv3u8YbP5gUK66J0dZugSem9t5x00cYAU=' 'sha256-L8/G57MGOcFhV3N5Hw72GktX2fz3MnbL3mPFjgbVdLY='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; frame-src 'none'; child-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-LZPZDKACz0ni0vcyVgipaU8hKZEixxI3QDEiDSWHOgc=' 'sha256-wiwiIX0aHDXO4i9VAKmQwOy5BmmcEKq6Ns0Ibs3qqiY=' 'sha256-N44I2vKdmZVgJLdZgWH2QkF6m9MzvciBJj2ogh2jf3I=' 'sha256-CYS9zaNcdkTycwevaRi7znmbzO/L8Lv6VR6ClwsK7mk=' 'sha256-QZFta9FFHNpCAX31vqs99TGF25HTyJalzbvrwEhW7F8=' 'sha256-L8/G57MGOcFhV3N5Hw72GktX2fz3MnbL3mPFjgbVdLY='; style-src 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; object-src 'none'; frame-src 'none'; child-src 'none'; worker-src 'none'; manifest-src 'none'; media-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
 <title>OT Security Engineering Reference (New)</title>
@@ -9944,7 +9944,7 @@ const OC_DATA = [
    ds:'Level 0 \u00b7 4-20 mA / HART / discrete',rp:'Not Ethernet',rport:'4-20 mA / HART',
    cbl:'<b>4-20 mA</b> analog, <b>HART</b> (digital over 4-20 mA), or discrete <b>24 VDC</b> on screw terminals.',
    prt:'Analog / HART / discrete into I/O modules. Remote-I/O racks may then use <b>PROFINET / EtherNet/IP</b> back to the PLC.',
-   std:'HART; NAMUR NE43 (fault signalling on the 4-20 mA loop).',
+   std:'HART; NAMUR NE43 (fault signaling on the 4-20 mA loop).',
    prac:'The last mile is usually <b>not Ethernet</b> \u2014 sensors wire to I/O; remote I/O rides industrial Ethernet upstream.'},
 ];
 const OC = {};
@@ -10148,7 +10148,7 @@ window.TCP_FLAG_INFO = {
   RST: ['Reset \u2014 abort the connection', 'Refused, crashed, or forcibly killed'],
   PSH: ['Push \u2014 deliver now', 'Don\u2019t buffer; hand data straight to the app'],
   URG: ['Urgent \u2014 the urgent pointer is valid', 'Rare; out-of-band data'],
-  ECE: ['ECN-Echo', 'Congestion signalling (with ECN)'],
+  ECE: ['ECN-Echo', 'Congestion signaling (with ECN)'],
   CWR: ['Congestion Window Reduced', 'Sender backed off after congestion'],
   NS:  ['Nonce Sum', 'Experimental ECN integrity \u2014 rarely used']
 };
@@ -10186,9 +10186,9 @@ const CLOUD_LAYERS = [];
 const CLOUD_ROLES = {};
 const CLOUD_PROVIDERS = {};
 
-const CLOUD_PRINCIPLES = ['Least privilege','Defence in depth','Encrypt everywhere','Zero trust networking','Continuous monitoring'];
+const CLOUD_PRINCIPLES = ['Least privilege','Defense in depth','Encrypt everywhere','Zero trust networking','Continuous monitoring'];
 const CLOUD_COMPLIANCE = 'Supports ISO 27001, SOC 2, PCI DSS, HIPAA, FedRAMP and NIST 800-53 control mapping.';
-const CLOUD_BENEFITS = ['Highly available','Scalable on demand','Cost optimised','Operationally repeatable'];
+const CLOUD_BENEFITS = ['Highly available','Scalable on demand','Cost optimized','Operationally repeatable'];
 
 function cloudNodeById(pid,nid){
   var p=CLOUD_PROVIDERS[pid]; if(!p) return null;
@@ -10593,7 +10593,7 @@ function renderSupplyChain() {
 
   const VEND = [
     ['globe','var(--o-5e9ed6)','Vendor trust & country-of-origin','Evaluate <b>who</b> makes a product and <b>where</b>, not just what it does. Assess ownership and <b>FOCI</b> (Foreign Ownership, Control, or Influence), and check exclusion lists before buying.',
-      ['<b>Section 889 (NDAA)</b> \u2014 bans federal use of certain Chinese telecom & video-surveillance gear (Huawei, ZTE, Hikvision, Dahua, Hytera).','<b>FASCSA / FASC</b> \u2014 the Federal Acquisition Security Council can issue removal/exclusion orders for risky products. The first order, made public in September 2025, covers <b>Acronis AG</b> products on intelligence-community systems.','<b>Prefer trusted, authorized suppliers</b>; treat gray-market and single-source foreign dependencies as elevated risk.','<b>US vs. foreign vendors</b> \u2014 country-of-origin is a risk input, not a verdict: document it, weigh it against criticality, and mitigate.']],
+      ['<b>Section 889 (NDAA)</b> \u2014 bans federal use of certain Chinese telecom & video-surveillance gear (Huawei, ZTE, Hikvision, Dahua, Hytera).','<b>FASCSA / FASC</b> \u2014 the Federal Acquisition Security Council recommends removal/exclusion orders for risky products; the Director of National Intelligence, DHS or the Department of War then issues them. The first order, issued by the DNI and made public in September 2025, covers <b>Acronis AG</b> products on intelligence-community systems. DHS extended it to civilian agencies in a notice published October 30, 2026.','<b>Prefer trusted, authorized suppliers</b>; treat gray-market and single-source foreign dependencies as elevated risk.','<b>US vs. foreign vendors</b> \u2014 country-of-origin is a risk input, not a verdict: document it, weigh it against criticality, and mitigate.']],
     ['chip','var(--o-4dd0c4)','Embedded systems & external dependencies','Embedded OT devices run firmware/RTOS you usually can\u2019t inspect, and modern products pull in dozens of external components. You can only manage what you can <b>see inside</b>.',
       ['<b>SBOM</b> (software) + <b>HBOM</b> (hardware) \u2014 the ingredient lists for what\u2019s actually inside a product.','<b>Firmware & RTOS</b> \u2014 a tainted image or hardware implant is nearly invisible; verify signatures and provenance.','<b>External dependencies</b> \u2014 open-source libraries, third-party components, cloud/managed services, and vendor remote access are all links to vet.','CISA’s <b>2026 Minimum Elements for an SBOM</b> (final, published July 2026) name <b>SPDX</b> and <b>CycloneDX</b> as the machine-readable formats.']],
   ];
@@ -11438,7 +11438,7 @@ function renderThreatActors() {
       ['Spearphishing and exploitation of external services for initial access','Sustained reconnaissance of industrial devices — HMIs, variable-frequency drives, metering modules, cellular gateways','Scans devices in an order that suggests it is mapping whole control loops, not single products','Ran a supply-chain campaign against European targets in 2024–2025'],
       'Internet-facing HMIs, drives, meters and gateways; suppliers; remote-access paths','Access handed to a disruptive operator; the damage comes later and from someone else.',
       'ru','Overlaps with parts of Sandworm reporting. Dragos tracks it separately because it gains the access that ELECTRUM later uses.','Stage 1 — access for a Stage 2 operator',
-      ['Hunt for the access, not the attack: new remote sessions, new accounts and unexpected tools','Find and remove internet-exposed HMIs, drives, meters and cellular gateways before they are catalogued','Watch for scanning that walks through the parts of one control loop in sequence'],
+      ['Hunt for the access, not the attack: new remote sessions, new accounts and unexpected tools','Find and remove internet-exposed HMIs, drives, meters and cellular gateways before they are cataloged','Watch for scanning that walks through the parts of one control loop in sequence'],
       'Between March and July 2025 it scanned U.S. industrial devices: Schneider Electric Altivar drives, smart HMIs, Accuenergy AXM metering modules and Sierra Wireless AirLink gateways. Dragos found no evidence of successful exploitation.'],
     ['VOLTZITE (Volt Typhoon)','Dragos designation · overlaps with Volt Typhoon reporting','Long-term pre-positioning in critical infrastructure rather than immediate disruption.',
       'Establish durable access and collect operational data for future use.',
@@ -11523,7 +11523,7 @@ function renderThreatActors() {
       'Small water, energy, food and agriculture sites with internet-facing control equipment','Operators locked out, manual operation, and in the water sector boil-water notices.',
       'crime','Joint advisory AA25-343A (December 9, 2025) names the pro-Russia groups Cyber Army of Russia Reborn, Z-Pentest, NoName057(16) and Sector16, and says the Russian military likely helped establish the first. Much activity in this category is never attributed.','Opportunistic, direct to exposed devices',
       ['Remove control equipment from the internet and close exposed VNC','Set unique passwords on every device','Keep a tested procedure for manual operation and for restoring a controller'],
-      'In July 2026, more than 30 Minnesota water and wastewater utilities reported intrusions into internet-facing PLCs, with no attribution. CISA warned on July 30 of a significant increase in such activity, with passwords changed, PLCs disconnected, boil-water notices and sustained manual operation.'],
+      'In July 2026, more than 30 Minnesota communities reported intrusions into internet-facing water and wastewater PLCs, with no attribution. CISA warned on July 30 of a significant increase in such activity across the sector, with passwords changed, PLCs disconnected, boil-water notices at some utilities (none in Minnesota) and sustained manual operation.'],
   ];
   const cnt = k => ACT.filter(a => a[7] === k).length;
   const filters = `<div class="ta7-filters" role="group" aria-label="Filter actors by origin"><button class="ta7-f active" data-ta7f="all" type="button">All <span>${ACT.length}</span></button>` +
@@ -11550,9 +11550,9 @@ function renderThreatActors() {
     ['Feb 17, 2026','Global','Dragos annual report names three new groups and now tracks 26, of which 11 were active in 2025.','AZURITE, PYROXENE, SYLVANITE'],
     ['Mar–Apr 2026','United States: water, energy, government','Internet-exposed Rockwell Automation PLCs disrupted using the vendor’s programming software; project files manipulated and HMI displays tampered with. Advisory AA26-097A issued April 7.','Iranian-affiliated actors (U.S. agencies)'],
     ['Apr 2026','Israel, water','Darktrace reports ZionSiphon, malware built to recognize water treatment and desalination systems.','Not attributed'],
-    ['Jul 2026','United States, water','More than 30 Minnesota water and wastewater utilities report intrusions into internet-facing PLCs. CISA alert on July 30 cites lockouts, boil-water notices and manual operation.','Not attributed'],
+    ['Jul 2026','United States, water','More than 30 Minnesota communities report intrusions into internet-facing water and wastewater PLCs on July 26\u201327, with operators locked out and crews running by hand. A CISA alert on July 30 cites boil-water notices elsewhere in the wider campaign; Minnesota issued none.','Not attributed'],
     ['Jul 22, 2026','United States','AA26-097A updated: the same actors also use Schneider Electric and Siemens programming tools, with guidance on finding malicious changes in reusable Rockwell code modules.','Iranian-affiliated actors (U.S. agencies)'],
-    ['Aug 19, 2026','United States, six sectors','Joint advisory AA26-231A: actors combine open-source Siemens S7 libraries with AI-generated scripts to scan for and tamper with exposed S7 PLCs. No high-impact attack reported yet.','Not attributed'],
+    ['Aug 19, 2026','United States, six sectors','Joint advisory AA26-231A: actors combine open-source Siemens S7 libraries with AI-generated scripts to find exposed S7 PLCs, read their data and test tools that could later write to them. The agencies call it reconnaissance and capability development; no disruption is reported.','Not attributed'],
   ];
   const MALWARE = [
     ['Stuxnet','2010','Siemens S7 PLCs driving uranium centrifuges','Changed controller logic while replaying normal readings to operators. Widely reported as a U.S.–Israeli operation; never officially acknowledged.'],
@@ -15083,7 +15083,7 @@ const OT = (function () {
     return '<nav aria-label="Operational Technology sections">' +
       '<h2 id="ref-h" class="first">Operational Technology' + (S.q ? '<span class="n">' + vis + ' of ' + all.length + ' match</span>' : '') + '</h2><ul class="nav otnav" aria-labelledby="ref-h">' + list + '</ul>' +
       (ex.length ? '<h2 id="ot-int-h">Interactive</h2><ul class="nav otnav" aria-labelledby="ot-int-h">' + ex.map((x) => '<li><a href="' + href('ot', 'reference', x.num) + '" data-ot="' + esc(x.num) + '"' + (cur === x.num ? ' aria-current="true"' : '') + '><span class="lbl">' + esc(x.title) + '</span></a></li>').join('') + '</ul>' : '') + '</nav>' +
-      '<div class="side-foot">Last updated: December 13, 2026<br>Version: 2.1</div>';
+      '<div class="side-foot">Last updated: December 15, 2026<br>Version: 2.1</div>';
   }
   // Sidebar click: a section hidden by the current search is reached by clearing the search first.
   function pick(num) {
